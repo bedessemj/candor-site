@@ -218,6 +218,12 @@ details[open]::details-content{block-size:auto;opacity:1}
 .ft-legal{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 32px;margin-top:36px;padding-top:8px;padding-bottom:28px;border-top:1px solid var(--rule);font-size:14px;line-height:1.5;color:var(--mute)}
 .ft-legal a{padding:11px 0;color:var(--mute)}
 
+/* note after a click on an e-mail link (written by site.js) */
+.copied{position:fixed;left:50%;bottom:24px;z-index:98;width:max-content;max-width:min(92vw,470px);padding:13px 18px;border:1px solid var(--rule);border-radius:2px;
+  background:#fff;color:var(--navy);box-shadow:0 12px 32px rgba(19,26,43,.28);font-size:15px;line-height:1.45;text-wrap:balance;
+  opacity:0;pointer-events:none;transform:translate(-50%,12px);transition:opacity .25s ease,transform .25s var(--ease)}
+.copied.on{opacity:1;transform:translate(-50%,0)}
+
 /* opt-out confirmation (written by measure.js) */
 .teamnote{position:fixed;left:16px;bottom:16px;z-index:99;max-width:320px;padding:10px 14px;background:var(--navy);color:#EEF1F5;font:13px/1.45 system-ui,-apple-system,sans-serif}
 

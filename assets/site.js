@@ -1,6 +1,30 @@
-/* candor.works motion. The page is complete without this file: it only marks things as they come into view. */
+/* candor.works motion and one small help. The page is complete without this file. */
 (function(){
   var d = document, root = d.documentElement;
+
+  /* E-mail links still open the visitor's mail program. The address is also copied and a short note says so,
+     because on a computer with no mail program set up the link alone does nothing. */
+  var note, timer;
+  d.addEventListener('click', function(e){
+    var a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"]') : null;
+    if(!a || !navigator.clipboard || !navigator.clipboard.writeText) return;
+    var address = a.getAttribute('href').slice(7).split('?')[0];
+    navigator.clipboard.writeText(address).then(function(){
+      if(!note){
+        note = d.createElement('div');
+        note.className = 'copied';
+        note.setAttribute('role', 'status');
+        d.body.appendChild(note);
+        void note.offsetWidth;
+      }
+      note.textContent = address + ' is copied. If your email did not open, paste it into a new message.';
+      note.classList.add('on');
+      clearTimeout(timer);
+      timer = setTimeout(function(){ note.classList.remove('on'); }, 7000);
+    }, function(){});
+  });
+
+  /* motion: things are marked as they come into view */
   if(!('IntersectionObserver' in window) || !root.classList) return;
   root.classList.add('js');
 

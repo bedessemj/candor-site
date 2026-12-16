@@ -5,9 +5,6 @@
 @font-face{font-family:'Archivo';font-style:normal;font-weight:300 800;font-stretch:62% 125%;font-display:swap;
   src:url(fonts/archivo-latin.woff2) format('woff2');
   unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:'Outfit';font-style:normal;font-weight:400 600;font-display:swap;
-  src:url(fonts/outfit-latin.woff2) format('woff2');
-  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Source Serif 4';font-style:normal;font-weight:400;font-display:swap;
   src:url(fonts/source-serif-4-latin.woff2) format('woff2');
   unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -61,21 +58,12 @@ h3,.pair dt{font-size:21px;font-weight:600;line-height:1.25;letter-spacing:-.01e
 .hd-static{position:static}
 .hd-row{display:flex;align-items:center;justify-content:space-between;gap:12px 40px;padding-top:18px;padding-bottom:18px}
 .brand{display:grid;color:inherit;text-decoration:none}
-.lockup{grid-area:1 / 1;display:flex;align-items:center;gap:12px;transition:opacity .3s ease}
-.lockup svg{flex:none}
-.wm{display:flex;flex-direction:column;font-family:'Outfit','Helvetica Neue',Arial,sans-serif}
-.wm-n{font-size:28px;font-weight:600;letter-spacing:-.01em;line-height:1}
-.wm-s{margin-top:3px;font-size:10px;font-weight:400;letter-spacing:.5em;line-height:1.2;text-transform:uppercase}
-.lg-d .wm-n{color:#EEF1F5}
-.lg-d .wm-s{color:#A9BDD4}
-.lg-l .wm-n{color:#131A2B}
-.lg-l .wm-s{color:#8A9BB0}
+/* the logo files (assets/img/logo-*.svg) at a fixed height, width from their own proportions; never under 40px tall */
+.lockup{grid-area:1 / 1;height:46px;width:auto;max-width:none;transition:opacity .3s ease}
+.lockup.big{height:68px}
 .hd .lg-l{opacity:0}
 .hd.is-light .lg-l{opacity:1}
 .hd.is-light .lg-d{opacity:0}
-.lockup.big{gap:16px}
-.lockup.big .wm-n{font-size:40px}
-.lockup.big .wm-s{margin-top:4px;font-size:13px}
 .nav{display:flex;align-items:center;gap:30px;font-size:16px;font-weight:500;line-height:1.4}
 .nav-links{display:flex;align-items:center;gap:30px}
 .nl{position:relative;padding:11px 0;color:inherit;text-decoration:none}
@@ -98,7 +86,7 @@ h3,.pair dt{font-size:21px;font-weight:600;line-height:1.25;letter-spacing:-.01e
 .hg-mark{position:absolute;left:13.1%;top:11.22%;width:73.8%}
 .hg-mark svg{width:100%;height:auto;overflow:visible}
 .tk{position:absolute;width:1px;height:4.08%}
-.tk-u{left:50%;top:8.16%;background:#6C9BD2}
+.tk-u{left:50%;top:8.16%;background:#4A7AB5}
 .tk-c{left:32.88%;top:87.5%;background:#3DB89A}
 .tk-i{left:67.12%;top:87.5%;background:#E0A832}
 .lb{position:absolute;transform:translateX(-50%);font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;white-space:nowrap;color:#DCE4EC}
